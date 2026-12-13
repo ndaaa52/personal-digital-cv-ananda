@@ -1,0 +1,1197 @@
+:root {
+  --bg-butter: #FFF8A6;
+  --bg-stripe: #F7EC7E;
+  --bg-panel: #FFFDF2;
+  --accent-tangerine: #E8381A;
+  --accent-cyan: #1DB4E8;
+  --accent-pink: #F472B6;
+  --accent-lavender: #F7B5E8;
+  --text-dark: #2B1810;
+  --text-muted: #5C3D2E;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --shadow-retro: 0 12px 28px rgba(43, 24, 16, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Latar Garis Vertikal Kuning Mentega seperti Gambar ke-6 */
+body.retro-stripes {
+  font-family: var(--font-sans);
+  color: var(--text-dark);
+  background-color: var(--bg-butter);
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--bg-butter) 0px,
+    var(--bg-butter) 36px,
+    var(--bg-stripe) 36px,
+    var(--bg-stripe) 72px
+  );
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(255, 253, 242, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--accent-tangerine);
+  padding: 0.75rem 1.5rem;
+}
+
+.nav-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-brand {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.35rem;
+  color: var(--accent-tangerine);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.flower-icon {
+  color: var(--accent-pink);
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  background-color: var(--accent-cyan);
+  color: #FFFFFF;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background-color: var(--accent-tangerine);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.7rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.section-block {
+  padding: 2.5rem 1.5rem;
+}
+
+/* PANEL SLIDE PRESENTASI ALA GAMBAR 6 */
+.hero-section {
+  padding: 3rem 1.5rem 2rem;
+}
+
+.hero-card, .slide-panel {
+  background-color: var(--bg-panel);
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 248, 166, 0.45) 0px,
+    rgba(255, 248, 166, 0.45) 34px,
+    rgba(247, 236, 126, 0.45) 34px,
+    rgba(247, 236, 126, 0.45) 68px
+  );
+  border-radius: 16px;
+  padding: 2rem 2.25rem;
+  box-shadow: var(--shadow-retro);
+  border: 2px solid rgba(232, 56, 26, 0.22);
+}
+
+.hero-top-meta, .panel-header-strip {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--accent-tangerine);
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.03em;
+}
+
+.hero-content-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Tipografi Besar "Creative Portfolio" dengan Pil Biru & Bunga Pink */
+.groovy-hero-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  line-height: 0.96;
+  color: var(--accent-tangerine);
+  letter-spacing: -0.02em;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.word-line {
+  display: inline-block;
+}
+
+.flower-letter {
+  position: relative;
+  display: inline-block;
+}
+
+.mini-flower {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  font-size: 1.2rem;
+  color: var(--accent-pink);
+  line-height: 1;
+}
+
+.pill-name-badge {
+  background-color: var(--accent-cyan);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 2.2vw, 1.55rem);
+  font-weight: 800;
+  padding: 0.35rem 1.35rem;
+  border-radius: 999px;
+  transform: rotate(-2deg);
+  margin: 0.15rem 0;
+  box-shadow: 0 4px 10px rgba(29, 180, 232, 0.3);
+}
+
+.hero-bottom-meta {
+  display: flex;
+  justify-content: space-between;
+  max-width: 440px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  margin-top: 0.85rem;
+}
+
+.hero-bio {
+  margin-top: 1rem;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  max-width: 540px;
+}
+
+.hero-actions {
+  margin-top: 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn-tangerine {
+  background-color: var(--accent-tangerine);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  transition: transform 0.2s ease;
+}
+
+.btn-tangerine:hover {
+  transform: translateY(-2px);
+}
+
+.btn-cyan {
+  background-color: var(--accent-cyan);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  transition: transform 0.2s ease;
+}
+
+.btn-cyan:hover {
+  transform: translateY(-2px);
+}
+
+/* Bingkai Foto Profil Hero */
+.hero-portrait-frame {
+  text-align: center;
+}
+
+.cyan-arch-card {
+  background-color: var(--accent-cyan);
+  padding: 0.65rem;
+  border-radius: 160px 160px 24px 24px;
+  border: 4px solid var(--accent-tangerine);
+  box-shadow: 8px 10px 0 var(--accent-tangerine);
+  overflow: hidden;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.cyan-arch-card img {
+  width: 100%;
+  aspect-ratio: 3 / 3.7;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 150px 150px 18px 18px;
+  display: block;
+}
+
+.portrait-sticker {
+  display: inline-block;
+  margin-top: 0.85rem;
+  background-color: #FFFFFF;
+  border: 2px solid var(--accent-tangerine);
+  color: var(--accent-tangerine);
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+}
+
+.mini-flower-inline {
+  color: var(--accent-pink);
+}
+
+/* DUAL SLIDE (Table of Contents & About Me) */
+.dual-slide-section {
+  padding: 1.5rem 1.5rem 2.5rem;
+}
+
+.dual-slide-grid {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 1.75rem;
+}
+
+.groovy-section-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  line-height: 1.04;
+  color: var(--accent-tangerine);
+}
+
+.mb-1 { margin-bottom: 1rem; }
+.mb-15 { margin-bottom: 1.35rem; }
+
+.toc-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 1.15rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+/* Bingkai Garis Melingkar Retro (Tangerine + Cyan seperti Gambar 6) */
+.retro-loop-frame {
+  background-color: #FFFFFF;
+  border-radius: 22px;
+  padding: 1.25rem;
+  position: relative;
+}
+
+.cyan-border {
+  border: 4px solid var(--accent-cyan);
+  box-shadow: 0 0 0 4px #FFFFFF, 0 0 0 7px var(--accent-tangerine);
+}
+
+.tangerine-border {
+  border: 4px solid var(--accent-tangerine);
+  box-shadow: 0 0 0 4px #FFFFFF, 0 0 0 7px var(--accent-cyan);
+}
+
+.dual-column-frame {
+  border: 4px solid var(--accent-cyan);
+  box-shadow: 0 0 0 4px #FFFFFF, 0 0 0 8px var(--accent-tangerine);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding: 1.75rem;
+}
+
+.toc-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.toc-list a {
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 800;
+  font-size: 0.86rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.toc-list a:hover {
+  background-color: var(--bg-butter);
+  color: var(--accent-tangerine);
+}
+
+/* About Me Split */
+.aboutme-split {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.aboutme-photo-wrap {
+  position: relative;
+}
+
+.groovy-overlay-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 2.15rem;
+  color: var(--accent-tangerine);
+  line-height: 1;
+  margin-bottom: 0.45rem;
+}
+
+.aboutme-photo {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 3px solid var(--accent-tangerine);
+  display: block;
+}
+
+.photo-caption-pill {
+  display: inline-block;
+  margin-top: 0.5rem;
+  background-color: var(--accent-cyan);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+}
+
+.hi-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.pink-flower-badge {
+  background-color: var(--accent-pink);
+  color: #FFFFFF;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.hi-heading {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text-dark);
+}
+
+.panel-body-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.65rem;
+}
+
+.mini-info-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.mini-info-pills span {
+  background-color: var(--bg-butter);
+  border: 1.5px solid var(--accent-tangerine);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* BACKGROUND (Education & Experience) */
+.sub-column-heading {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: var(--accent-tangerine);
+  margin-bottom: 1rem;
+}
+
+.timeline-entry {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px dashed rgba(29, 180, 232, 0.35);
+}
+
+.timeline-entry:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.year-pill {
+  display: inline-block;
+  background-color: var(--accent-cyan);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.35rem;
+}
+
+.timeline-entry h4 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.org-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--accent-tangerine);
+  margin-bottom: 0.35rem;
+}
+
+.entry-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.retro-bullet-list {
+  padding-left: 1.15rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.retro-bullet-list li {
+  margin-bottom: 0.3rem;
+}
+
+/* SKILLS SECTION */
+.skills-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.skill-box {
+  background-color: #FFFFFF;
+  border-radius: 18px;
+  padding: 1.35rem;
+  border: 3px solid var(--text-dark);
+}
+
+.cyan-accent { border-color: var(--accent-cyan); }
+.tangerine-accent { border-color: var(--accent-tangerine); }
+.pink-accent { border-color: var(--accent-pink); }
+.yellow-accent { border-color: #EAB308; }
+
+.skill-box-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent-tangerine);
+  margin-bottom: 0.3rem;
+}
+
+.skill-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 900;
+  margin-bottom: 0.4rem;
+}
+
+.skill-box p {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag-cloud span {
+  background-color: var(--bg-butter);
+  border: 1.5px solid var(--accent-tangerine);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+}
+
+/* PROJECTS SHOWCASE (Gaya Grid Foto + Pil Label Gambar 6 Slide 5) */
+.projects-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-showcase-card {
+  background-color: #FFFFFF;
+  border: 3px solid var(--accent-tangerine);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 6px 8px 0 rgba(232, 56, 26, 0.16);
+}
+
+.project-img-container {
+  position: relative;
+  height: 215px;
+  background-color: #F3F4F6;
+  border-bottom: 3px solid var(--accent-tangerine);
+}
+
+.project-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.project-pill-label {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  border: 2px solid var(--text-dark);
+  background-color: #FFFFFF;
+  color: var(--text-dark);
+}
+
+.cyan-pill { background-color: var(--accent-cyan); color: #FFFFFF; border-color: #FFFFFF; }
+.tangerine-pill { background-color: var(--accent-tangerine); color: #FFFFFF; border-color: #FFFFFF; }
+.pink-pill { background-color: var(--accent-pink); color: #FFFFFF; border-color: #FFFFFF; }
+
+.project-info {
+  padding: 1.25rem;
+}
+
+.project-course {
+  font-size: 0.73rem;
+  font-weight: 800;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.project-info h3 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 900;
+  color: var(--text-dark);
+  line-height: 1.2;
+  margin-bottom: 0.55rem;
+}
+
+.project-info p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.project-result-bar {
+  background-color: var(--bg-butter);
+  border: 1.5px solid var(--accent-tangerine);
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--accent-tangerine);
+}
+
+/* CERTIFICATES */
+.cert-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.cert-box {
+  background-color: #FFFFFF;
+  border: 3px solid var(--accent-cyan);
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 5px 6px 0 rgba(29, 180, 232, 0.2);
+}
+
+.cert-date-pill {
+  display: inline-block;
+  background-color: var(--accent-tangerine);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.cert-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 900;
+  margin-bottom: 0.35rem;
+}
+
+.cert-org {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  margin-bottom: 0.35rem;
+}
+
+.cert-meta {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.cert-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cert-link:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-tangerine);
+  box-shadow: 6px 8px 0 rgba(232, 56, 26, 0.22);
+}
+
+.cert-open-badge {
+  display: inline-block;
+  margin-top: 0.9rem;
+  background-color: var(--bg-butter);
+  border: 1.5px solid var(--accent-cyan);
+  color: var(--text-dark);
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  text-align: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cert-link:hover .cert-open-badge {
+  background-color: var(--accent-tangerine);
+  border-color: var(--accent-tangerine);
+  color: #FFFFFF;
+}
+
+/* CONTACT */
+.contact-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.privacy-box {
+  background-color: #FFFFFF;
+  border-left: 4px solid var(--accent-cyan);
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.contact-pill-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-pill-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FFFFFF;
+  border: 3px solid var(--accent-cyan);
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.88rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.contact-pill-link:hover {
+  background-color: var(--accent-tangerine);
+  border-color: var(--accent-tangerine);
+  color: #FFFFFF;
+  transform: translateX(4px);
+}
+
+.retro-footer {
+  background-color: var(--accent-tangerine);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-content-grid,
+  .dual-slide-grid,
+  .toc-layout,
+  .aboutme-split,
+  .dual-column-frame,
+  .contact-split {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-panel);
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+    border-bottom: 3px solid var(--accent-tangerine);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .mobile-menu-btn {
+    display: inline-block;
+  }
+}
+
+/* EDUCATION & EXPERIENCE TERPISAH */
+.edu-item-card h3,
+.exp-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.experience-stack {
+  padding: 1.75rem;
+}
+
+.mb-075 {
+  margin-bottom: 0.75rem;
+}
+
+.contact-pill-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 1.25rem;
+}
+
+.contact-svg-icon {
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px;
+  min-height: 20px;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* GALERI FOTO EXPERIENCE INTERN */
+.exp-intern-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.exp-photo-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.exp-photo-card {
+  background-color: var(--bg-panel);
+  border: 3px solid var(--accent-cyan);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 4px 5px 0 rgba(29, 180, 232, 0.22);
+}
+
+.exp-photo-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  display: block;
+}
+
+.exp-photo-card figcaption {
+  background-color: var(--bg-butter);
+  border-top: 2px solid var(--accent-cyan);
+  padding: 0.35rem 0.65rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .exp-intern-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-photo-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .exp-photo-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* SUSUNAN ATAS-BAWAH PENUH (TABLE OF CONTENTS & ABOUT ME) */
+.dual-slide-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+/* Rapikan Table of Contents agar 2 kolom sejajar & tidak ada ruang kosong */
+.toc-layout {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 0;
+}
+
+.toc-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1.25rem;
+}
+
+/* Rapikan About Me agar Foto & Teks menyatu penuh tanpa ruang kosong */
+.aboutme-split {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+.aboutme-photo-wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.groovy-overlay-title {
+  margin-bottom: 0;
+}
+
+.aboutme-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  max-height: 310px;
+  object-fit: cover;
+  object-position: center 65%; /* Memfokuskan pada tim di bagian bawah foto */
+  border-radius: 16px;
+  border: 3px solid var(--accent-tangerine);
+}
+
+.photo-caption-pill {
+  margin-top: 0;
+  text-align: center;
+}
+
+.aboutme-split .retro-loop-frame {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+  .toc-layout,
+  .toc-list,
+  .aboutme-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* TAUTAN WEBSITE KAMPUS & SEKOLAH PADA EDUCATION */
+.edu-item-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+
+.org-inline-link {
+  color: var(--accent-tangerine);
+  text-decoration: none;
+  border-bottom: 1.5px dashed var(--accent-tangerine);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.org-inline-link:hover {
+  color: var(--accent-cyan);
+  border-bottom-color: var(--accent-cyan);
+}
+
+.edu-website-pill {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--bg-butter);
+  border: 2px solid var(--accent-cyan);
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 0.38rem 0.9rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.edu-website-pill:hover {
+  background-color: var(--accent-cyan);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* GRID KARTU PRAKTIKUM PADA EXPERIENCE */
+.practicum-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+  gap: 1.15rem;
+  margin-top: 0.75rem;
+}
+
+.prac-item-card {
+  background-color: var(--bg-panel);
+  border: 2.5px solid var(--accent-cyan);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 5px 0 rgba(29, 180, 232, 0.16);
+}
+
+.prac-thumb {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  border-bottom: 2.5px solid var(--accent-cyan);
+  display: block;
+}
+
+.prac-dual-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 165px;
+  border-bottom: 2.5px solid var(--accent-cyan);
+}
+
+.prac-dual-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.prac-dual-img img:first-child {
+  border-right: 2px solid var(--accent-cyan);
+}
+
+.prac-content {
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.prac-badge {
+  align-self: flex-start;
+  background-color: var(--accent-tangerine);
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.prac-content h4 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 900;
+  color: var(--text-dark);
+}
+
+.mt-05 {
+  margin-top: 0.5rem;
+}
+
+/* STYLING KARTU PROYEK VIDEO YOUTUBE */
+.project-video-placeholder {
+  background: linear-gradient(135deg, #1DB4E8 0%, #E8381A 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-cover-graphic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.88rem;
+}
+
+.video-play-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  color: var(--accent-tangerine);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.project-yt-link {
+  color: var(--accent-tangerine);
+  text-decoration: none;
+  display: block;
+  text-align: center;
+}
+
+.project-yt-link:hover {
+  text-decoration: underline;
+}
+
+/* THUMBNAIL YOUTUBE DENGAN TOMBOL PLAY */
+.yt-thumb-wrapper {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background-color: #1A1A1A;
+}
+
+.yt-thumb-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06); /* Menghilangkan garis hitam atas-bawah bawaan thumbnail YouTube */
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.yt-thumb-wrapper:hover img {
+  transform: scale(1.12);
+  filter: brightness(0.85);
+}
+
+.yt-play-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(232, 56, 26, 0.92);
+  border: 3px solid #FFFFFF;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  padding-left: 3px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.yt-thumb-wrapper:hover .yt-play-badge {
+  transform: translate(-50%, -50%) scale(1.1);
+  background-color: var(--accent-cyan);
+}
